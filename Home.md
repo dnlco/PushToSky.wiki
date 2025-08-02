@@ -1,6 +1,6 @@
 Welcome to the PushToSky wiki!
 
-PushToSky
+###PushToSky###
 
 Phone-based Astronomical Telescope Control, Simply 
 
