@@ -55,7 +55,7 @@ Now, in the Tracking tab, you can select an object you like (Deep sky objects/M3
 Phone sensors are not very accurate, so manual correction may be needed occasionally. 
 
 
-## Explanation:
+## Explanation
 
 *Settings
 
@@ -161,7 +161,7 @@ Most a Tracking (Követés) fülön kiválaszthatsz egy tetszőleges objektumot 
 A telefon szenzorai nem túl pontosak, így időnként kézi korrekcióra szükség lehet.
 
 
-## Magyarázat:
+## Magyarázat
 
 * Beállítások
 
