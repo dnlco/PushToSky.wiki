@@ -18,7 +18,7 @@ Connect to the world of stars – look up at the sky and control smartly!
 
 🌐 Client-server connection Phone data is sent to the PC via Wi-Fi, where the system displays the current direction, suggests movements, and allows orientation using a virtual sky. 
 
-#User Manual 
+## User Manual 
 
 Installation Kit: 
 
@@ -55,7 +55,7 @@ Now, in the Tracking tab, you can select an object you like (Deep sky objects/M3
 Phone sensors are not very accurate, so manual correction may be needed occasionally. 
 
 
-#Explanation:
+## Explanation:
 
 *Settings
 
@@ -124,7 +124,7 @@ Egycsillagos vagy többpontos tanítással a rendszer képes korrigálni a szenz
 🌐 Kliens-szerver kapcsolat
 A telefon adatai Wi-Fi-n keresztül jutnak el a számítógéphez, ahol a rendszer megjeleníti az aktuális irányt, mozgásokat javasol, és egy virtuális égbolton segíti a tájékozódást.
 
-#Használati útmutató
+## Használati útmutató
 
 Telepítőkészlet:
 
@@ -161,7 +161,7 @@ Most a Tracking (Követés) fülön kiválaszthatsz egy tetszőleges objektumot 
 A telefon szenzorai nem túl pontosak, így időnként kézi korrekcióra szükség lehet.
 
 
-#Magyarázat:
+## Magyarázat:
 
 * Beállítások
 
