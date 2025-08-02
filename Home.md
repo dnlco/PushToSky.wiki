@@ -98,6 +98,7 @@ Point the telescope at a star, for example, Polaris. Select Polaris from the lis
 
 
 
+
 #PushToSky - Hu
 
 Telefonalapú Csillagászati Teleszkóp Irányítás, Egyszerűen.
