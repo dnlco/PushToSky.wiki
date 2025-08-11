@@ -211,4 +211,4 @@ A gomb megnyomását követően egy virtuális égbolt nyílik meg amely segíth
 
 Irányítsuk a teleszkópot például a sarkcsillagra. A listából jelöljük meg a sarkcsillagot majd nyomjuk meg a „Jelölés és Korrekció” gombot. Ez után már a „Követés” fülön már a „Célpont Kiválasztása” szekcióban választhatunk célpont objektumot.
 
-Contact: pushtoskyhelp@gmail.com
+Contact: info@pushtosky.com
