@@ -60,7 +60,7 @@ Phone sensors are not very accurate, so manual correction may be needed occasion
 *Settings
 
 ** Azimuth Correction by Elevation:
-A common error with phone sensors is that the azimuth value drifts when measuring elevation from 0 to 90 degrees. This function is designed to correct that drift between 0–90, 90-180, 180-270 and 270–360 degrees.
+It is common for phone sensors to have a shift in the Azimuth value when measuring altitude from 0 to 90 degrees. This function is intended to correct this.
 
 ** Direction Indicator Sensitivity (Degrees):
 The sensitivity of the direction indicator system located under the “Tracking” tab can be adjusted between 0.3–1 degrees.
@@ -167,7 +167,7 @@ A telefon szenzorai nem túl pontosak, így időnként kézi korrekcióra szüks
 
 ** Azimut Korrekció Emelkedésfüggően (Fok):
 
-A telefonszenzoroknál gyakori hiba, hogy magasságmérésnél 0-ról 90 fokig az Azimute érték is elcsúszik. Ez a funkció ezt hivatott korrigálni 0–90, 90-180, 180-270 and 270–360 fok között.
+A telefonszenzoroknál gyakori, hogy magasságmérésnél 0-ról 90 fokig az Azimute érték is elcsúszik. Ez a funkció ezt hivatott korrigálni.
 
 ** Irányító Rendszer Érzékenysége (Fok):
 
