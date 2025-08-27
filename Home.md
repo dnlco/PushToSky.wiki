@@ -16,7 +16,7 @@ Connect to the world of stars – look up at the sky and control smartly!
 
 ✨ Star calibration and correction Through one-star or multi-point teaching, the system can correct sensor errors – ensuring even more precise targeting. 
 
-🌐 Client-server connection Phone data is sent to the PC via Wi-Fi, where the system displays the current direction, suggests movements, and allows orientation using a virtual sky. 
+🌐 Client-server connection Phone data is sent to the PC via Wi-Fi, where the system displays the current direction, suggests movements. 
 
 ## User Manual 
 
@@ -87,9 +87,6 @@ During the day, the PushToSky system can even be calibrated using a single mark 
 ** Current Position and Offset:
 Indicates the current direction of the telescope and provides the option for manual correction and offsetting.
 
-** Virtual Sky:
-After pressing the button, a virtual sky view opens up, which can help with orientation in the night sky.
-
 *One-Star Alignment
 
 Point the telescope at a star, for example, Polaris. Select Polaris from the list, then press the “Current Position and Offset” button. After this, under the “Tracking” tab in the “Target Selection” section, you can choose a target object.
@@ -122,7 +119,7 @@ A rendszer kiszűri és kisimítja a mobiltelefon zajos szenzoradatait, megbízh
 Egycsillagos vagy többpontos tanítással a rendszer képes korrigálni a szenzorhibákat – így még pontosabb célzást tesz lehetővé.
 
 🌐 Kliens-szerver kapcsolat
-A telefon adatai Wi-Fi-n keresztül jutnak el a számítógéphez, ahol a rendszer megjeleníti az aktuális irányt, mozgásokat javasol, és egy virtuális égbolton segíti a tájékozódást.
+A telefon adatai Wi-Fi-n keresztül jutnak el a számítógéphez, ahol a rendszer megjeleníti az aktuális irányt, mozgásokat javasol.
 
 ## Használati útmutató
 
@@ -202,10 +199,6 @@ Nappal akár a Hold egyszeri megjelölésével is tanítható a PushToSky rendsz
 ** Jelenlegi Pozíció és Eltolás:
 
 Jelöli a teleszkóp aktuális irányát és lehetőséget ad kézi korrigálásra, eltolásra.
-
-** Virtuális Égbolt
-
-A gomb megnyomását követően egy virtuális égbolt nyílik meg amely segíthet az égbolton való tájékozódásban.
 
 * Egycsillagos tanítás (Alignment)
 
